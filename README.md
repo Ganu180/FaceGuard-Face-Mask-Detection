@@ -33,24 +33,16 @@ The project uses a MobileNetV2-based transfer learning model to classify faces i
 ## 🖥️ Application Screenshots
 
 ### 1. FaceGuard Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/dashboard.png)
 
 ### 2. Image-Based Detection
-![Image Detection](screenshots/image-detection.png)
+![Image Detection](Screenshots/image-detection.png)
 
 ### 3. Multiple Face Detection
-![Multiple Face Detection](screenshots/multiple-faces.png)
+![Multiple Face Detection](Screenshots/multiple-faces.png)
 
 ### 4. Live Webcam Detection
-![Live Webcam](screenshots/webcam-detection.png)
-
-*Note: Add your actual screenshots to the `screenshots` folder using the filenames above.*
-
-## 🎬 Screen Recording Demo
-
-A demonstration video showcasing the complete FaceGuard application, including image upload, face detection, prediction results, and real-time webcam functionality.
-
-**Demo Video:** Add your YouTube or Google Drive video link here.
+![Live Webcam](Screenshots/webcam-detection.png)
 
 ## 🧠 Model Architecture
 
@@ -102,7 +94,7 @@ FaceGuard/
 ├── .streamlit/
 │   └── config.toml
 │
-└── screenshots/
+└── Screenshots/
     ├── dashboard.png
     ├── image-detection.png
     ├── multiple-faces.png
